@@ -12,3 +12,4 @@
 - [Kubernetes by example](http://kubernetesbyexample.com/)
 - [Kubernetes 101](http://container.training/kube-halfday.yml.html)
 - [Microservices Solution Patterns](https://dzone.com/articles/microservices-solution-patterns-1)
+- [Istio Makes a Mesh Of Things](https://developers.redhat.com/blog/2018/03/06/introduction-istio-makes-mesh-things)
