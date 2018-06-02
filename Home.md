@@ -11,3 +11,4 @@
 - [Scaling Kubernetes to Support 50000 Services](https://docs.google.com/presentation/d/1BaIAywY2qqeHtyGZtlyAp89JIZs59MZLKcFLxKE6LyM)
 - [Kubernetes by example](http://kubernetesbyexample.com/)
 - [Kubernetes 101](http://container.training/kube-halfday.yml.html)
+- [Microservices Solution Patterns](https://dzone.com/articles/microservices-solution-patterns-1)
