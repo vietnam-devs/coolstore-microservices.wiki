@@ -1,10 +1,11 @@
 ### References 
 - https://github.com/thesandlord/Istio101
 - https://github.com/jbossdemocentral/coolstore-microservice and [the introduction](https://developers.redhat.com/blog/2017/05/16/openshift-and-devops-the-coolstore-microservices-example)
+
 ### Articles
 - [Large-scale cluster management at Google with Borg](http://static.googleusercontent.com/media/research.google.com/zh-CN//pubs/archive/43438.pdf)
-- [MicroService Proxy Gateway Solutions](https://gist.github.com/StevenACoffman/acf1133da6c5ff5226c0f6eb8fbd8132)
-- [How We Architected and Run Kubernetes on OpenStack at Scale at Yahoo! JAPAN](https://www.solinea.com/blog/solinea-kubernetes-io)
+- [**MicroService Proxy Gateway Solutions**](https://gist.github.com/StevenACoffman/acf1133da6c5ff5226c0f6eb8fbd8132)
+- [**How We Architected and Run Kubernetes on OpenStack at Scale at Yahoo! JAPAN**](https://www.solinea.com/blog/solinea-kubernetes-io)
 - [The Kubernetes Effect](https://www.infoq.com/articles/kubernetes-effect)
 - [Microservices with Kubernetes](https://robertbrem.github.io/Microservices_with_Kubernetes)
 - [A Beginner’s Guide to Kubernetes](https://dzone.com/articles/a-beginners-guide-to-kubernetes)
@@ -12,4 +13,4 @@
 - [Kubernetes by example](http://kubernetesbyexample.com/)
 - [Kubernetes 101](http://container.training/kube-halfday.yml.html)
 - [Microservices Solution Patterns](https://dzone.com/articles/microservices-solution-patterns-1)
-- [Istio Makes a Mesh Of Things](https://developers.redhat.com/blog/2018/03/06/introduction-istio-makes-mesh-things)
+- [**Istio Makes a Mesh Of Things**](https://developers.redhat.com/blog/2018/03/06/introduction-istio-makes-mesh-things)
