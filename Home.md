@@ -1,6 +1,6 @@
 ### References 
 - https://github.com/thesandlord/Istio101
-- https://github.com/jbossdemocentral/coolstore-microservice
+- https://github.com/jbossdemocentral/coolstore-microservice and [the introduction](https://developers.redhat.com/blog/2017/05/16/openshift-and-devops-the-coolstore-microservices-example)
 ### Articles
 - [Large-scale cluster management at Google with Borg](http://static.googleusercontent.com/media/research.google.com/zh-CN//pubs/archive/43438.pdf)
 - [MicroService Proxy Gateway Solutions](https://gist.github.com/StevenACoffman/acf1133da6c5ff5226c0f6eb8fbd8132)
