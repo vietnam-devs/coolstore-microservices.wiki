@@ -16,4 +16,3 @@
 - [**Istio Makes a Mesh Of Things**](https://developers.redhat.com/blog/2018/03/06/introduction-istio-makes-mesh-things)
 - [**Building a Microservices Application in Go Following the CQRS Pattern**](https://outcrawl.com/go-microservices-cqrs-docker/) - NATS protocol has mentioned in this article
 - [**Designing microservices: Interservice communication**](https://github.com/mspnp/architecture-center/blob/master/docs/microservices/interservice-communication.md)
-- [mTLS - Securing Microservice Architecture with Mutual TLS Authentication](https://www.slideshare.net/lmeirosu/mtls-securing-microservice-architecture-with-mutual-tls-authentication)
