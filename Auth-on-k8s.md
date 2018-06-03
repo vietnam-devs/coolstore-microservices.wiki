@@ -2,6 +2,7 @@
 - [k8s-auth-client](https://github.com/vimond/k8s-auth-client) - auth client for k8s
 
 # Articles
+- [mTLS - Securing Microservice Architecture with Mutual TLS Authentication](https://www.slideshare.net/lmeirosu/mtls-securing-microservice-architecture-with-mutual-tls-authentication)
 - [Comparing Kubernetes Authentication Methods](https://medium.com/@etienne_24233/comparing-kubernetes-authentication-methods-6f538d834ca7)
 - [Protect Kubernetes Dashboard with OpenID Connect](https://itnext.io/protect-kubernetes-dashboard-with-openid-connect-104b9e75e39c)
 - [Step by step guide to integrate LDAP with Kubernetes](https://medium.com/@pmvk/step-by-step-guide-to-integrate-ldap-with-kubernetes-1f3fe1ec644e)
