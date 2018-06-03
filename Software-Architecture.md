@@ -1,5 +1,6 @@
-# SQRS & Event Sourcing
+# CQRS & Event Sourcing
 ### Articles
+- https://medium.com/kontenainc/event-sourcing-microservices-with-kafka-2568801527d8
 - https://speakerdeck.com/vgoldin/es-and-kafka
 
 ### Source codes
