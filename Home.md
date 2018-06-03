@@ -1,6 +1,7 @@
 ### References 
 - https://github.com/thesandlord/Istio101
 - https://github.com/jbossdemocentral/coolstore-microservice and [the introduction](https://developers.redhat.com/blog/2017/05/16/openshift-and-devops-the-coolstore-microservices-example)
+- [microservice_workshop](https://github.com/meta-magic/microservice_workshop) - Excellent article for concepts and designs MSA in the real-world
 
 ### Articles
 - [Large-scale cluster management at Google with Borg](http://static.googleusercontent.com/media/research.google.com/zh-CN//pubs/archive/43438.pdf)
