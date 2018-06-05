@@ -4,5 +4,6 @@
 - https://speakerdeck.com/vgoldin/es-and-kafka
 
 ### Source codes
+- [Workflow and Saga in MSA using Camuda & Kafka](https://github.com/flowing/flowing-retail)
 - https://github.com/ivanpaulovich/jambo-event-sourcing
 - https://github.com/vgoldin/cqrs-eventsourcing-kafka
