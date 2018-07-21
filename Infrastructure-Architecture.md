@@ -4,6 +4,7 @@
 - [microservice_workshop](https://github.com/meta-magic/microservice_workshop) - Excellent article for concepts and designs MSA in the real-world
 
 ### Articles
+- [12 factors with Containerization](https://github.com/docker/labs/tree/master/12factor)
 - [Large-scale cluster management at Google with Borg](http://static.googleusercontent.com/media/research.google.com/zh-CN//pubs/archive/43438.pdf)
 - [**MicroService Proxy Gateway Solutions**](https://gist.github.com/StevenACoffman/acf1133da6c5ff5226c0f6eb8fbd8132)
 - [**How We Architected and Run Kubernetes on OpenStack at Scale at Yahoo! JAPAN**](https://www.solinea.com/blog/solinea-kubernetes-io)
