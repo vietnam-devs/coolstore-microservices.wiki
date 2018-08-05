@@ -7,6 +7,7 @@
 - https://github.com/arun-gupta/java-k8s
 - IBM cloud: [cloud-native kubernetes](https://github.com/ibm-cloud-architecture/refarch-cloudnative-kubernetes) and [cloud native blue web](https://github.com/ibm-cloud-architecture/refarch-cloudnative-bluecompute-web/tree/kube-int#validate-the-deployment)
 - [microservice_workshop](https://github.com/meta-magic/microservice_workshop) - Excellent article for concepts and designs MSA in the real-world
+- [istio-workshop](http://blog.christianposta.com/istio-workshop) - Really deep about Envoy and Istio.
 
 ### Articles
 - [12 factors with Containerization](https://github.com/docker/labs/tree/master/12factor)
