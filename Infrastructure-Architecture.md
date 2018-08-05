@@ -5,6 +5,7 @@
 - https://github.com/kbastani/spring-cloud-microservice-example
 - https://github.com/microservices-demo and [the introduction](https://container-solutions.com/net-experience-microservices-net-coredockerkubernetesweavenetazure/)
 - https://github.com/arun-gupta/java-k8s
+- IBM cloud: [cloud-native kubernetes](https://github.com/ibm-cloud-architecture/refarch-cloudnative-kubernetes) and [cloud native blue web](https://github.com/ibm-cloud-architecture/refarch-cloudnative-bluecompute-web/tree/kube-int#validate-the-deployment)
 - [microservice_workshop](https://github.com/meta-magic/microservice_workshop) - Excellent article for concepts and designs MSA in the real-world
 
 ### Articles
