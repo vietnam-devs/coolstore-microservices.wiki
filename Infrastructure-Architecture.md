@@ -1,9 +1,9 @@
 ### References 
 - https://github.com/thesandlord/Istio101
 - https://github.com/jbossdemocentral/coolstore-microservice and [the introduction](https://developers.redhat.com/blog/2017/05/16/openshift-and-devops-the-coolstore-microservices-example)
-- https://github.com/instana/robot-shop and [introduction](https://www.infoq.com/news/2018/07/instana-sample-microservices-app)
+- https://github.com/instana/robot-shop and [the introduction](https://www.infoq.com/news/2018/07/instana-sample-microservices-app)
 - https://github.com/kbastani/spring-cloud-microservice-example
-- https://github.com/microservices-demo
+- https://github.com/microservices-demo and [the introduction](https://container-solutions.com/net-experience-microservices-net-coredockerkubernetesweavenetazure/)
 - https://github.com/arun-gupta/java-k8s
 - [microservice_workshop](https://github.com/meta-magic/microservice_workshop) - Excellent article for concepts and designs MSA in the real-world
 
