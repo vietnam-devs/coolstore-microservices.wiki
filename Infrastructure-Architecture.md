@@ -10,7 +10,7 @@
 - [istio-workshop](http://blog.christianposta.com/istio-workshop) - Really deep about Envoy and Istio.
 
 ### Articles
-- [Service Mesh eco-system](http://layer5.io/service-meshes)
+- [Service Mesh Umbrella](http://layer5.io/service-meshes)
 - [12 factors with Containerization](https://github.com/docker/labs/tree/master/12factor)
 - [Large-scale cluster management at Google with Borg](http://static.googleusercontent.com/media/research.google.com/zh-CN//pubs/archive/43438.pdf)
 - [**MicroService Proxy Gateway Solutions**](https://gist.github.com/StevenACoffman/acf1133da6c5ff5226c0f6eb8fbd8132)
