@@ -1,6 +1,4 @@
-## Installation
-
-### Up and Running locally with "Docker for Desktop", development only
+# Up and Running locally with "Docker for Desktop", development only
 
 1. Make sure we have **`Docker for Desktop`** running with **`Kubernetes`** option enabled. We need to install **`kubectl`**, **`helm`** and **`istioctl`** on the build machine as well.
 
@@ -8,7 +6,7 @@
 
 `git clone https://github.com/vietnam-devs/coolstore-microservices.git`
 
-2. Then `cd` into `coolstore-microservices` folder (just cloned)
+3. Then `cd` into `coolstore-microservices` folder (just cloned)
 
 ```
 > ./deploys/scripts/build-all-images.sh
@@ -25,7 +23,7 @@ It should run and package all docker images, type `docker images` to check it.
 > helm init --service-account tiller --upgrade
 ```
 
-Waiting until it download and run on your machine.
+Waiting until it downloads and runs on your machine.
 
 5. Get `istio-ingressgateway` IP address
 
@@ -48,7 +46,7 @@ gateway:
 > kubectl create -f <(istioctl kube-inject -f deploys/k8s/dev-all-in-one.yaml)
 ```
 
-8. Add hosts file with following content (`/ect/hosts`)
+8. Add hosts file with following content (`/etc/hosts`)
 
 ```
 127.0.0.1   api.coolstore.local
@@ -59,9 +57,9 @@ gateway:
 Waiting for the container provision completed
 
 ```
-> curl -I http://coolstore.local # website
-> curl -I http://api.coolstore.local # api gateway
-> curl -I http://id.coolstore.local # identity provider
+> curl -I http://coolstore.local # Website
+> curl -I http://api.coolstore.local # API Gateway
+> curl -I http://id.coolstore.local # Identity Provider
 ```
 
 :bee: Hola! We get it works on the local machine.
