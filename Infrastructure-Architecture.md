@@ -1,4 +1,6 @@
 ### References: projects and workshops
+- https://github.com/Microsoft/TailwindTraders-Backend
+- https://github.com/Microsoft/SmartHotel360-Backend
 - https://github.com/thesandlord/Istio101
 - https://github.com/jbossdemocentral/coolstore-microservice and [the introduction](https://developers.redhat.com/blog/2017/05/16/openshift-and-devops-the-coolstore-microservices-example)
 - https://github.com/instana/robot-shop and [the introduction](https://www.infoq.com/news/2018/07/instana-sample-microservices-app)
