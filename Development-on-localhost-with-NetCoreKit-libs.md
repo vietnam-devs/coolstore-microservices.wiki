@@ -12,6 +12,7 @@ It should create a file `.gitmodules` with the content as below
 [submodule "src/netcorekit"]
 	path = src/netcorekit
 	url = https://github.com/cloudnative-netcore/netcorekit
+	ignore = dirty
 ```
 
 To update the content from `NetCoreKit` project, run 
