@@ -28,3 +28,5 @@ And in the code
     }}
 />
 ```
+
+#ref https://www.pluralsight.com/guides/typescript-pass-function-react
