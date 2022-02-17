@@ -9,7 +9,8 @@ Blazor => https://github.com/vietnam-devs/coolstore-microservices/tree/ce2a3e87c
 
 ![image](https://user-images.githubusercontent.com/422341/154425624-d4430c55-4697-4c3b-9f2e-a1d76038e3b6.png)
 
-- Can scale down to zero which cannot do with ACI, AppRunner and Cloud Run
+- Just like Cloud Run, ACA can [scale down to zero](https://aws.amazon.com/blogs/publicsector/scaling-zero-serverless-way-future-university-of-york/) which cannot do with ACI or AWS App Runner
+  - Cloud Run => https://cloud.google.com/run/docs/about-instance-autoscaling
 
 - Put YARP in front of services => https://github.com/bradygaster/ASPNETCoreWithYarpOnAzureContainerApps/tree/main/DotNetOnContainerApps.Proxy
 - 
