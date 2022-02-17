@@ -20,6 +20,10 @@ Blazor => https://github.com/vietnam-devs/coolstore-microservices/tree/ce2a3e87c
 # AWS App Runner
 - https://docs.aws.amazon.com/apprunner/latest/dg/service-source-code-python.html
 
+![image](https://user-images.githubusercontent.com/422341/154475726-10f55f37-b47b-4df8-ae09-5ce2db737ce8.png)
+
+> You cannot scale it to zero, you need to have at least 1 instance, but you can stop it anytime to save cost. And only Node and Python are supported in Build mode
+
 # Google Cloud Run
 - https://cloud.google.com/run/docs/quickstarts/build-and-deploy/python
 
