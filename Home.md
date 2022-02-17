@@ -22,3 +22,5 @@ Blazor => https://github.com/vietnam-devs/coolstore-microservices/tree/ce2a3e87c
 
 # Google Cloud Run
 - https://cloud.google.com/run/docs/quickstarts/build-and-deploy/python
+
+> Cloud Run suits best for 1 process (a.k.a. container) per instance, so if you need to run a sidecar container better go with GKE Autopilot. In addition, Cloud Run doesn't support messaging/eventing, so if your application needs to consume any Kafka topic or any kind of message-driven component, better go with GKE Autopilot. Now, about GKE Autopilot, if you need a scale-to-zero container you'd better go with a self-managed GKE cluster, because GKE Autopilot doesn't have support to Knative yet, not to mention Istio service mesh, etc.
